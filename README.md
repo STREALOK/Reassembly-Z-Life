@@ -20,7 +20,7 @@ Made by Rook, with Claudia.
 The DLL here is the call census: besides handing every ship back to the game's own AI, it counts how often the game asks it and writes one summary line a minute (at most 120) to a text file beside it. Its source is `ai/src/probe.cpp`.
 
 ## Install
-Or copy the `Rook's Z-Life` folder of this repository into `%USERPROFILE%\Saved Games\Reassembly\mods\` and switch it on in the game's Mods screen.
+Copy the `Rook's Z-Life` folder of this repository into `%USERPROFILE%\Saved Games\Reassembly\mods\` and switch it on in the game's Mods screen.
 
 ## Licence
 Code (the `.lua` files and any C++ source) is under the GNU Affero General Public License v3.0 (`LICENSE`); art and text (pictures, this README) are under Creative Commons Attribution-ShareAlike 4.0 (`LICENSES/CC-BY-SA-4.0.txt`).
