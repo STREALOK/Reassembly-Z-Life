@@ -27,6 +27,14 @@ The DLL here is the call census: besides handing every ship back to the game's o
 ## Install
 Copy the `Rook's Z-Life` folder of this repository into `%USERPROFILE%\Saved Games\Reassembly\mods\` and switch it on in the game's Mods screen.
 
+## Rook's Reassembly mods on GitHub
+- [Rook's Living Galaxy](https://github.com/STREALOK/Reassembly-Living_Galaxy)
+- [Brutalisk](https://github.com/STREALOK/Reassembly-Brutalisk-Faction)
+- [Rook's Rules](https://github.com/STREALOK/Reassembly-Rooks_Rules)
+- [Trees of the Night](https://github.com/STREALOK/Trees-of-the-Night)
+- [Rook's Hangars](https://github.com/STREALOK/Reassembly-Rooks_Hangars)
+- [Rook's Z-Life](https://github.com/STREALOK/Reassembly-Z-Life) (this one)
+
 ## Licence
 Code (the `.lua` files and any C++ source) is under the GNU Affero General Public License v3.0 (`LICENSE`); art and text (pictures, this README) are under Creative Commons Attribution-ShareAlike 4.0 (`LICENSES/CC-BY-SA-4.0.txt`).
 
