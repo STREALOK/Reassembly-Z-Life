@@ -2,6 +2,11 @@
 
 The Zone: a wild kind of region, thick with rocks and wrecks, and the life that has moved into it.
 
+## New on 28 Nov 2026
+- Stations across the Zone: the Scrap Truss, Salvage Chain and Junk Spire (Scavengers), the Watcher Nest and Maw Pit (Burrowers), the Kelp Bed (grazers), and the Knot Lattice, Arc Wheel and Bloom Bed (anomalies).
+- The Scavengers' engines also turn their ships; thrust x5.
+- A clearer thumbnail.
+
 ## What it adds
 - The Scavengers: junk-welded salvage crews whose Salvage Designators loose swarms of tiny amber mites to cut wrecks apart, and Magnet Rakes to pull in what comes loose. Peaceful unless pushed.
 - The Burrowers: fleshy things that live in the rocks, fast and hard to kill, a toothed mouth that churns as it turns toward you, tendrils that lash. Swarmlings come with them.
