@@ -5,7 +5,7 @@
     explosionColor0=0xffb000, explosionColor1=0xb4642d,
     aiflags=PEACEFUL|CAUTIOUS|FLOCKING|SOCIAL, ainame="RookZLife" },
   91 = { name=_("Burrowers"), playable=0, start="91_Burrow Grub", primaries=3,
-    color0=0x3b2228, color1=0xb8ff3a, color2=0x6b3440,
+    color0=0x24121a, color1=0xb8ff3a, color2=0x6b3440,
     explosionColor0=0xb8ff3a, explosionColor1=0x6b3440,
     aiflags=AGGRESSIVE|DODGES },
   92 = { name=_("Drifters"), playable=0, start="92_Grazer Calf", primaries=3,
